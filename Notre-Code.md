@@ -18,7 +18,7 @@ _Ecrit par Maxence_
 - <img width="417" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/9d82b768-014a-4057-b9d2-2f52918dd7e0">
 - 6- Rendez vous dans cette partie du code:
 - <img width="286" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/1b383e73-023b-4268-801a-3f2bfc658282">
-- 7- Vous trouverez NATURE (, RESIDENCE (residence), ENERGIE (energie), EMPLOI (emploie) et DETRUIT (terrain_vague).
+- 7- Vous trouverez NATURE (nature), RESIDENCE (residence), ENERGIE (energie), EMPLOI (emploie) et DETRUIT (terrain_vague).
 - 8- Choisissez le type de la case à la quelle vous appliquez la modification de texture. (exemple: ENERGIE ou DETRUIT)
 - 9- Changez la valeur qui y était avant (ex: ressources/map/energie.png ou ressources/map/detruit.png)
 - <img width="251" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/73cf7274-4a30-446e-846f-b4a2642bf307">
