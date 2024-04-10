@@ -4,6 +4,7 @@
 Une douce cité s’étale sur un terrain de 100 parcelles carrées identiques et réparties dans
 un grand carré.
 
+# Types de Cases
 On y trouve cinq types de territoire :
 ## La zone résidentielle, ou Résidence. 🏠
 - Des Humains y résident. 
