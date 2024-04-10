@@ -7,7 +7,7 @@ _Ecrit par Sylvain_
 # Cases.py
 _Ecrit par Maxence_
 
-# Comment changer les icônes
+# Comment changer les icônes?
 - 1- Allez dans le fichier api.py
 - 2- Allez au dossier racine du projet
 - <img width="459" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/579b63f5-357a-4e97-9917-9448f63f1e33">
@@ -24,3 +24,9 @@ _Ecrit par Maxence_
 - <img width="251" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/73cf7274-4a30-446e-846f-b4a2642bf307">
 - 10- Mettez ressources/map/(votre nom de fichier).png (exemple: ressources/map/ma_case_energie.png ou ressources/map/ma_case_energie.png)
 _Ecrit par Sylvain_
+
+# Comment lancer le programme?
+- Lancez le fichier api.py
+
+# Comment utiliser l'éditeur?
+- 1- Lancez l'interface (Voir)
