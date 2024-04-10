@@ -1,6 +1,6 @@
 # Bienvenue dans la Documentation du Projet n°3 - MétéoPolis.
 
-# Contexte du projet :
+# Contexte du projet
 Une douce cité s’étale sur un terrain de 100 parcelles carrées identiques et réparties dans
 un grand carré.
 
