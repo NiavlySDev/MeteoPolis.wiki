@@ -37,3 +37,5 @@ On y trouve cinq types de territoire :
 - Toutefois, l’ancien bourgmestre vous met en garde : Le terrain sur lequel vous bâtirez a été maudit il y a des siècles de cela, et il est possible que les forces chaotiques de Dame Nature s’y déchainent à tout moment…
 
 # **Bienvenue à Météopolis !**
+
+**Ecrit par Sylvain**
