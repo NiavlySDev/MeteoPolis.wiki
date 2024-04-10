@@ -38,4 +38,4 @@ On y trouve cinq types de territoire :
 
 # **Bienvenue à Météopolis !**
 
-__Ecrit par Sylvain__
+_Ecrit par Sylvain_
