@@ -5,8 +5,8 @@
 - 1- Allez au dossier racine du projet
 - <img width="459" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/579b63f5-357a-4e97-9917-9448f63f1e33">
 - 2- Rendez vous dans: ressources/map/(la case que vous voulez changer)
-- <img width="546" alt="image" src="https://github.com/NiavlySDev/MeteoPolis/assets/78169329/3251d047-ff24-4801-b274-c967c3671df1">
-- <img width="549" alt="image" src="https://github.com/NiavlySDev/MeteoPolis/assets/78169329/fe3dfb0c-bb39-4909-bdcd-ce2c3efc8bb6">
+- ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/0b5adb47-3124-4c88-9b42-90165fcbbf1d)
+- ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/496b47ed-a66e-44a0-a5ff-4a483d440b7a)
 - (ex: ici je veux modifier la case energie du printemps)
 - 3- Placez vos images (/!!!\ EN PNG /!!!\), nommez les "(case)_(saison).png" et placez la dans le dossier
 - (ex: je place "energie_printemps.png" dans le dossier ressources/map/energie)
