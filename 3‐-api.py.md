@@ -28,7 +28,7 @@ Donc s'occupe de tout gérer via les méthodes que les boutons appellent.
 - Le title de la fenêtre
 - La version du code
 **PS:**
- - Si vous voulez nous cassez les noix et modifier les images: [[Comment changer les icônes?](https://github.com/NiavlySDev/MeteoPolis/wiki/Général#comment-changer-les-icônes)]
+ - Si vous voulez nous cassez les noix et modifier les images: [[Comment changer les icônes?](https://github.com/NiavlySDev/MeteoPolis/wiki/2‐-Comment-Faire%3F#comment-changer-les-icônes)]
 
 ## C) Méthodes pour gérer la carte
 ### 1. lecture_fichier(nom_fichier : str) -> list
