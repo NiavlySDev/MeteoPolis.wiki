@@ -1,1 +1,0 @@
-# [Général](https://github.com/NiavlySDev/MeteoPolis/wiki/Général)
