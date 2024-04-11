@@ -1,21 +1,16 @@
-# Comment lancer le programme?
+# Comment Lancer le Programme?
 - Lancez le fichier api.py
 
 # Comment changer les icônes?
 - 1- Allez au dossier racine du projet
 - <img width="459" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/579b63f5-357a-4e97-9917-9448f63f1e33">
-- 2- Rendez vous dans: ressources/map
-- <img width="589" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/878ad0b2-5eeb-4bf3-854f-ec7cf1706d5a">
-- 3- Placez vos images (/!!!\ EN PNG /!!!\) et renommez le comme vous le voulez (exemple: ma_case_energie.png ou ma_case_out.png)
-- 4- Rendez vous dans le fichier "api.py"
-- <img width="417" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/9d82b768-014a-4057-b9d2-2f52918dd7e0">
-- 5- Rendez vous dans cette partie du code:
-- <img width="286" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/1b383e73-023b-4268-801a-3f2bfc658282">
-- 6- Vous trouverez NATURE (nature), RESIDENCE (residence), ENERGIE (energie), EMPLOI (emploie) et DETRUIT (terrain_vague).
-- 7- Choisissez le type de la case à la quelle vous appliquez la modification de texture. (exemple: ENERGIE ou DETRUIT)
-- 8- Changez la valeur qui y était avant (ex: ressources/map/energie.png ou ressources/map/detruit.png)
-- <img width="251" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/73cf7274-4a30-446e-846f-b4a2642bf307">
-- 10- Mettez ressources/map/(votre nom de fichier).png (exemple: ressources/map/ma_case_energie.png ou ressources/map/ma_case_energie.png)
+- 2- Rendez vous dans: ressources/map/(la case que vous voulez changer)
+- <img width="546" alt="image" src="https://github.com/NiavlySDev/MeteoPolis/assets/78169329/3251d047-ff24-4801-b274-c967c3671df1">
+- <img width="549" alt="image" src="https://github.com/NiavlySDev/MeteoPolis/assets/78169329/fe3dfb0c-bb39-4909-bdcd-ce2c3efc8bb6">
+- 3- Placez vos images (/!!!\ EN PNG /!!!\) (ex: ici on va changer la case energie du printemps)
+- 4- Nommez les "(case)_(saison).png" et placez la bien dans le dossier de la case en question
+- (ex: je place "energie_printemps.png" dans le dossier ressources/map/energie)
+- 5- Relancez l'interface! [[Comment lancer le programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme)]
 
 # Comment utiliser l'éditeur?
 - 1- Lancez l'interface ([Voir](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
@@ -40,7 +35,7 @@
 - 3- Vous trouverez:
 - ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/3bd4cbfb-7cca-43a7-89d3-8b8b7fc0a733)
 - 4- Changer le 5 en nombre de secondes que vous voulez
-- 5- Sauvegarder le fichier et Lancer la simulation ([Comment Faire?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
+- 5- Sauvegarder le fichier et Lancer la simulation ([Comment Lancer le Programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
 
 
 _Page Ecrite par Sylvain_
