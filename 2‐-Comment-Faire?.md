@@ -1,17 +1,6 @@
 # Comment Lancer le Programme?
 - Lancez le fichier api.py
 
-# Comment changer les icônes?
-- 1- Allez au dossier racine du projet
-- <img width="459" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/579b63f5-357a-4e97-9917-9448f63f1e33">
-- 2- Rendez vous dans: ressources/map/(la case que vous voulez changer)
-- ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/0b5adb47-3124-4c88-9b42-90165fcbbf1d)
-- ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/496b47ed-a66e-44a0-a5ff-4a483d440b7a)
-- (ex: ici je veux modifier la case energie du printemps)
-- 3- Placez vos images (/!!!\ EN PNG /!!!\), nommez les "(case)_(saison).png" et placez la dans le dossier
-- (ex: je place "energie_printemps.png" dans le dossier ressources/map/energie)
-- 5- Relancez l'interface! [[Comment lancer le programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme)]
-
 # Comment utiliser l'éditeur?
 - 1- Lancez l'interface ([Voir](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
 - 2- Cliquez sur le bouton "MODIFIER LA CARTE" en bas 
@@ -37,5 +26,15 @@
 - 4- Changer le 5 en nombre de secondes que vous voulez
 - 5- Sauvegarder le fichier et Lancer la simulation ([Comment Lancer le Programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
 
+# Comment changer les icônes?
+- 1- Allez au dossier racine du projet
+- <img width="459" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/579b63f5-357a-4e97-9917-9448f63f1e33">
+- 2- Rendez vous dans: ressources/map/(la case que vous voulez changer)
+- ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/0b5adb47-3124-4c88-9b42-90165fcbbf1d)
+- ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/496b47ed-a66e-44a0-a5ff-4a483d440b7a)
+- (ex: prenons l'exemple si on veut modifier la case energie du printemps)
+- 3- Placez vos images, nommez les "(case)_(saison).png" et placez la dans le dossier
+- (ex: je place "energie_printemps.png" dans le dossier ressources/map/energie)
+- 4- Relancez l'interface! [[Comment lancer le programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme)]
 
 _Page Ecrite par Sylvain_
