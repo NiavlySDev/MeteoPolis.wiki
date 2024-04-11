@@ -14,11 +14,11 @@ Donc s'occupe de tout gérer via les méthodes que les boutons appellent.
 
 # II/ Les méthodes à part:
 ## A) parametre_modifiable() -> int
-### Cette méthode stocke au début du fichier la taille des cases en pixels:
+**Cette méthode stocke au début du fichier la taille des cases en pixels:**
 - taille_cases = 48
 
 ## B) parametres_immuables() -> dict
-### Cette méthode stocke l'ensemble des variables AUXQUELLES VOUS NE DEVEZ PAS TOUCHER!
+**Cette méthode stocke l'ensemble des variables AUXQUELLES VOUS NE DEVEZ PAS TOUCHER!**
 - Le lien vers l'image de la case NATURE
 - Le lien vers l'image de la case ENERGIE
 - Le lien vers l'image de la case EMPLOI
@@ -27,7 +27,7 @@ Donc s'occupe de tout gérer via les méthodes que les boutons appellent.
 - Les codes couleurs des cases pour l'affichage de leur santé
 - Le title de la fenêtre
 - La version du code
-### PS:
+**PS:**
  - Si vous voulez nous cassez les noix et modifier les images: [[Comment changer les icônes?](https://github.com/NiavlySDev/MeteoPolis/wiki/Général#comment-changer-les-icônes)]
 
 ## C) Méthodes pour gérer la carte
