@@ -2,10 +2,10 @@
 # Projet n°3 - MétéoPolis
 
 ## Sylvain Crocquevieille
-- Documentation
+- Documentation -> Tutos
 - Code
 ## Victor Gauvrit
-- Documentation
+- Documentation -> Code en lui même
 - Code
 - Texturing
 ## Maxence Antonio
