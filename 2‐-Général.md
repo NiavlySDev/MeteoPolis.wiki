@@ -16,7 +16,6 @@
 - 8- Changez la valeur qui y était avant (ex: ressources/map/energie.png ou ressources/map/detruit.png)
 - <img width="251" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/73cf7274-4a30-446e-846f-b4a2642bf307">
 - 10- Mettez ressources/map/(votre nom de fichier).png (exemple: ressources/map/ma_case_energie.png ou ressources/map/ma_case_energie.png)
-_Ecrit par Sylvain_
 
 # Comment utiliser l'éditeur?
 - 1- Lancez l'interface ([Voir](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
@@ -43,12 +42,5 @@ _Ecrit par Sylvain_
 - 4- Changer le 5 en nombre de secondes que vous voulez
 - 5- Sauvegarder le fichier et Lancer la simulation ([Comment Faire?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
 
-# Documentations des Fichiers:
-## api.py
-_Ecrit par Victor_
 
-## MeteoPolis.py
-_Ecrit par Sylvain_
-
-## Cases.py
-_Ecrit par Maxence_
+_Page Ecrite par Sylvain_
