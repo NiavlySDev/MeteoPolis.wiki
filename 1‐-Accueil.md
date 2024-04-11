@@ -1,4 +1,4 @@
-# Bienvenue à MétéoPolis! Nous allons vous présenter l'histoire de cette douce et magnifique cité dont personne ne connais la vraie histoire.
+**Bienvenue à MétéoPolis! Nous allons vous présenter l'histoire de cette douce et magnifique cité dont personne ne connais la vraie histoire.**
 
 # Contexte du projet
 Une douce cité s’étale sur un terrain de 100 parcelles carrées identiques et réparties dans
