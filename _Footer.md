@@ -1,11 +1,11 @@
-Projet n°3 - MétéoPolis
+# Projet n°3 - MétéoPolis
 
-Sylvain Crocquevieille
+## Sylvain Crocquevieille
 - Documentation
 - Code
-Victor Gauvrit
+## Victor Gauvrit
 - Documentation
 - Code
 - Texturing
-Maxence Antonio
+## Maxence Antonio
 - Code
