@@ -2,7 +2,7 @@
 - Lancez le fichier api.py
 
 # Comment utiliser l'éditeur?
-- 1- Lancez l'interface ([Voir](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
+- 1- Lancez l'interface ([Voir](https://github.com/NiavlySDev/MeteoPolis/wiki/2‐-Comment-Faire%3F#comment-lancer-le-programme))
 - 2- Cliquez sur le bouton "MODIFIER LA CARTE" en bas 
 - <img width="460" alt="image" src="https://github.com/NiavlySDev/Projet3/assets/78169329/f3804771-a0a8-4015-afbf-618a872d43ff">
 - 3- Vous aurez cette page:
@@ -24,7 +24,7 @@
 - 3- Vous trouverez:
 - ![image](https://github.com/NiavlySDev/MeteoPolis/assets/78169329/3bd4cbfb-7cca-43a7-89d3-8b8b7fc0a733)
 - 4- Changer le 5 en nombre de secondes que vous voulez
-- 5- Sauvegarder le fichier et Lancer la simulation ([Comment Lancer le Programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme))
+- 5- Sauvegarder le fichier et Lancer la simulation [[Comment Lancer le Programme?](https://github.com/NiavlySDev/MeteoPolis/wiki/2‐-Comment-Faire%3F#comment-lancer-le-programme)]
 
 # Comment changer les icônes?
 - 1- Allez au dossier racine du projet
@@ -35,6 +35,6 @@
 - (ex: prenons l'exemple si on veut modifier la case energie du printemps)
 - 3- Placez vos images, nommez les "(case)_(saison).png" et placez la dans le dossier
 - (ex: je place "energie_printemps.png" dans le dossier ressources/map/energie)
-- 4- Relancez l'interface! [[Comment lancer le programme?](https://github.com/NiavlySDev/Projet3/wiki/Général#comment-lancer-le-programme)]
+- 4- Relancez l'interface! [[Comment lancer le programme?](https://github.com/NiavlySDev/MeteoPolis/wiki/2‐-Comment-Faire%3F#comment-lancer-le-programme)]
 
 _Page Ecrite par Sylvain_
